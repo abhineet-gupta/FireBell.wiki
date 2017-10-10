@@ -32,4 +32,4 @@ More details, e.g. sensor values, can be read under `Dashboard->Status` for sens
 - Each sensor can provide its last sensor values + location via a GET call to `http://13.72.243.229/retrieve_loc.php` with no parameters.
 - Individual sensors can be queried for N number of records via a GET request to `http://13.72.243.229/retrieve.php` with the following two parameters: `sid=X` and `limit=Y` where X is the *sensor_id* and Y is the number of records to retrieve.
 
-PHP scripts to enable the above manipulation can be found in [remote_sensor/azure_api](../remote_sensor/azure_api "Sensor Scripts").
+PHP scripts to enable the above manipulation can be found in [remote_sensor/azure_api](../tree/master/remote_sensor/azure_api "Sensor Scripts").
