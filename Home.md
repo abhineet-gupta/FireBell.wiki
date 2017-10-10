@@ -20,7 +20,7 @@ More details, e.g. sensor values, can be read under `Dashboard->Status` for sens
 
 ### Adding Sensor Data
 
-- Fake sensor data can be generated via `remote_sensor/FakeSensorData.py`.
+- Fake sensor data can be generated via [this](../tree/master/remote_sensor/FakeSensorData.py) script.
 - Sensor data can be *manually* added via a POST request to `http://13.72.243.229/add.php` with the following form data:
  - `sensor_id` [Integer]
  - `temp` [Float, in deg C]
